@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+// Data simulasi jadwal ruangan yang sudah terpakai
+>>>>>>> b9a7fd2ffda451367984c5f376fd4fa7d3c7a23d
 const jadwalTerpakai = [
   { ruangan: "Lab Komputer 1", tanggal: "2026-12-01", jamMulai: "08:00", jamSelesai: "10:00" }
 ];
@@ -17,5 +21,5 @@ function cekKetersediaanJadwal(ruangan, tanggal, jamMulai, jamSelesai) {
     return { valid: false, pesan: "Jadwal bentrok! Ruangan sudah dipesan pada jam tersebut." };
   }
 
-  return { valid: true, pesan: "Jadwal tersedia dan peminjaman berhasil diajukan." };
+  return { valid: true, pesan: "Jadwal tersedia dan siap diproses." };
 }
