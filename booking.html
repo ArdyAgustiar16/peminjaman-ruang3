@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Peminjaman Ruang</title>
+</head>
+<body>
+  <h2>Form Pengajuan Peminjaman Ruang</h2>
+  <form id="formBooking">
+    <label>Nama Peminjam:</label><br>
+    <input type="text" id="peminjam" required><br><br>
+
+    <label>Pilih Ruangan:</label><br>
+    <select id="ruangan">
+      <option value="Lab Komputer 1">Lab Komputer 1</option>
+      <option value="Ruang Rapat FTIK">Ruang Rapat FTIK</option>
+      <option value="Aula Kampus">Aula Kampus</option>
+    </select><br><br>
+
+    <label>Tanggal Peminjaman:</label><br>
+    <input type="date" id="tanggal" required><br><br>
+
+    <label>Jam Mulai - Selesai:</label><br>
+    <input type="time" id="jamMulai" required> s/d <input type="time" id="jamSelesai" required><br><br>
+
+    <button type="submit">Ajukan Peminjaman</button>
+  </form>
+</body>
+</html>
